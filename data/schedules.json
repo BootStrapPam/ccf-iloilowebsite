@@ -1,0 +1,206 @@
+{
+  "schedules": [
+    {
+      "id": "elevate-men-tue-1930",
+      "ministry": "elevate",
+      "audience": "men_single",
+      "label": "Tuesdays, 7:30 PM — Small Group Room A (Jaro Campus)",
+      "leaderName": "Kuya Mark D.",
+      "leaderContact": "09xx-xxx-1234",
+      "active": true
+    },
+    {
+      "id": "elevate-men-sat-1600",
+      "ministry": "elevate",
+      "audience": "men_single",
+      "label": "Saturdays, 4:00 PM — Coffee Connect (Iloilo Downtown)",
+      "leaderName": "Kuya JP S.",
+      "leaderContact": "09xx-xxx-5678",
+      "active": true
+    },
+    {
+      "id": "elevate-women-wed-1900",
+      "ministry": "elevate",
+      "audience": "women_single",
+      "label": "Wednesdays, 7:00 PM — Zoom DGroup (Online)",
+      "leaderName": "Ate Joy L.",
+      "leaderContact": "09xx-xxx-1111",
+      "active": true
+    },
+    {
+      "id": "elevate-women-sun-1500",
+      "ministry": "elevate",
+      "audience": "women_single",
+      "label": "Sundays, 3:00 PM — Prayer Corner (Church Lobby)",
+      "leaderName": "Ate Mica P.",
+      "leaderContact": "09xx-xxx-2222",
+      "active": true
+    },
+    {
+      "id": "elevate-couples-fri-2000",
+      "ministry": "elevate",
+      "audience": "couples_married",
+      "label": "Fridays, 8:00 PM — Zoom Couples DGroup (Online)",
+      "leaderName": "Ptr. Noel & Jen",
+      "leaderContact": "09xx-xxx-3333",
+      "active": true
+    },
+    {
+      "id": "elevate-solo-sun-1400",
+      "ministry": "elevate",
+      "audience": "solo_parents",
+      "label": "Sundays, 2:00 PM — Solo Parents Care Group (Room C)",
+      "leaderName": "Ate Liza R.",
+      "leaderContact": "09xx-xxx-4444",
+      "active": true
+    },
+    {
+      "id": "elevate-widows-thu-1900",
+      "ministry": "elevate",
+      "audience": "widows_widowers",
+      "label": "Thursdays, 7:00 PM — Widows/Widowers Support DGroup (Room D)",
+      "leaderName": "Kuya Ben T.",
+      "leaderContact": "09xx-xxx-5555",
+      "active": true
+    },
+
+    {
+      "id": "b1g-men-mon-1900",
+      "ministry": "b1g",
+      "audience": "men_single",
+      "label": "Mondays, 7:00 PM — Men’s DGroup (Sports Court Side)",
+      "leaderName": "Kuya Ron C.",
+      "leaderContact": "09xx-xxx-7777",
+      "active": true
+    },
+    {
+      "id": "b1g-women-tue-1900",
+      "ministry": "b1g",
+      "audience": "women_single",
+      "label": "Tuesdays, 7:00 PM — Women’s DGroup (Room B)",
+      "leaderName": "Ate Bea G.",
+      "leaderContact": "09xx-xxx-8888",
+      "active": true
+    },
+    {
+      "id": "b1g-couples-sat-1000",
+      "ministry": "b1g",
+      "audience": "couples_married",
+      "label": "Saturdays, 10:00 AM — Couples DGroup (Family Hall)",
+      "leaderName": "Bro. Paolo & Ana",
+      "leaderContact": "09xx-xxx-9999",
+      "active": true
+    },
+    {
+      "id": "b1g-solo-wed-1930",
+      "ministry": "b1g",
+      "audience": "solo_parents",
+      "label": "Wednesdays, 7:30 PM — Solo Parents DGroup (Online)",
+      "leaderName": "Ate Trixie M.",
+      "leaderContact": "09xx-xxx-1212",
+      "active": true
+    },
+    {
+      "id": "b1g-widows-sun-1300",
+      "ministry": "b1g",
+      "audience": "widows_widowers",
+      "label": "Sundays, 1:00 PM — Widows/Widowers DGroup (Room E)",
+      "leaderName": "Kuya Allan F.",
+      "leaderContact": "09xx-xxx-3434",
+      "active": true
+    },
+
+    {
+      "id": "wow-men-thu-1900",
+      "ministry": "wow",
+      "audience": "men_single",
+      "label": "Thursdays, 7:00 PM — Men & Women Mixed DGroup (Room F)",
+      "leaderName": "Kuya Nico V.",
+      "leaderContact": "09xx-xxx-5656",
+      "active": true
+    },
+    {
+      "id": "wow-women-sat-1500",
+      "ministry": "wow",
+      "audience": "women_single",
+      "label": "Saturdays, 3:00 PM — WOW Women’s DGroup (Cafe Corner)",
+      "leaderName": "Ate Rina S.",
+      "leaderContact": "09xx-xxx-7878",
+      "active": true
+    },
+    {
+      "id": "wow-couples-sun-1600",
+      "ministry": "wow",
+      "audience": "couples_married",
+      "label": "Sundays, 4:00 PM — Couples DGroup (Room G)",
+      "leaderName": "Ptr. Leo & May",
+      "leaderContact": "09xx-xxx-9090",
+      "active": true
+    },
+    {
+      "id": "wow-solo-fri-1900",
+      "ministry": "wow",
+      "audience": "solo_parents",
+      "label": "Fridays, 7:00 PM — Solo Parents DGroup (Room H)",
+      "leaderName": "Ate Grace N.",
+      "leaderContact": "09xx-xxx-2323",
+      "active": true
+    },
+    {
+      "id": "wow-widows-wed-1900",
+      "ministry": "wow",
+      "audience": "widows_widowers",
+      "label": "Wednesdays, 7:00 PM — Widows/Widowers DGroup (Online)",
+      "leaderName": "Kuya Dino R.",
+      "leaderContact": "09xx-xxx-4545",
+      "active": true
+    },
+
+    {
+      "id": "movement-men-sat-1700",
+      "ministry": "movement",
+      "audience": "men_single",
+      "label": "Saturdays, 5:00 PM — Movement DGroup (Community Center)",
+      "leaderName": "Kuya Arvin J.",
+      "leaderContact": "09xx-xxx-6767",
+      "active": true
+    },
+    {
+      "id": "movement-women-sat-1700",
+      "ministry": "movement",
+      "audience": "women_single",
+      "label": "Saturdays, 5:00 PM — Movement DGroup (Community Center)",
+      "leaderName": "Ate Sheena J.",
+      "leaderContact": "09xx-xxx-6868",
+      "active": true
+    },
+    {
+      "id": "movement-couples-tue-2000",
+      "ministry": "movement",
+      "audience": "couples_married",
+      "label": "Tuesdays, 8:00 PM — Couples DGroup (Online)",
+      "leaderName": "Bro. Cris & Mae",
+      "leaderContact": "09xx-xxx-6969",
+      "active": true
+    },
+    {
+      "id": "movement-solo-mon-1900",
+      "ministry": "movement",
+      "audience": "solo_parents",
+      "label": "Mondays, 7:00 PM — Solo Parents DGroup (Room I)",
+      "leaderName": "Ate Sol A.",
+      "leaderContact": "09xx-xxx-7070",
+      "active": true
+    },
+    {
+      "id": "movement-widows-thu-1930",
+      "ministry": "movement",
+      "audience": "widows_widowers",
+      "label": "Thursdays, 7:30 PM — Widows/Widowers DGroup (Room J)",
+      "leaderName": "Kuya Manny P.",
+      "leaderContact": "09xx-xxx-7171",
+      "active": true
+    }
+  ]
+}
+

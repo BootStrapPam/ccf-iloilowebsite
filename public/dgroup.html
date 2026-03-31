@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CCF Iloilo | DGroup</title>
+    <meta name="description" content="Join a DGroup in CCF Iloilo. Dynamic form with ministry schedules (dummy data). Responses saved to Excel locally." />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <div data-include="/partials/header.html"></div>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-card">
+            <div class="hero-media" aria-hidden="true"></div>
+            <div class="hero-body">
+              <div class="kicker">DGroup</div>
+              <h1>Join a Discipleship Group</h1>
+              <p class="lead">
+                Fill out this form to connect with a DGroup. Schedules below are sample/dummy placeholders and can be
+                edited in <code>data/schedules.json</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid grid-2">
+            <div class="card">
+              <h2 style="margin:0 0 10px;">DGroup Signup Form</h2>
+              <p class="muted" style="margin:0 0 14px;">
+                Required fields are marked. We’ll follow up with you based on the schedule you chose.
+              </p>
+
+              <form id="dgroupForm" class="form" novalidate>
+                <div class="field">
+                  <label for="name">Full Name *</label>
+                  <input id="name" name="name" autocomplete="name" placeholder="Juan Dela Cruz" required />
+                </div>
+
+                <div class="field">
+                  <label for="gender">Gender *</label>
+                  <select id="gender" name="gender" required>
+                    <option value="">Select…</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="address">Address *</label>
+                  <input id="address" name="address" autocomplete="street-address" placeholder="Iloilo City" required />
+                </div>
+
+                <div class="field">
+                  <label for="birthday">Birthday</label>
+                  <input id="birthday" name="birthday" type="date" />
+                  <div id="agePreview" class="help">Tip: If you add a birthday, we’ll auto-compute your age.</div>
+                </div>
+
+                <div class="field">
+                  <label for="age">Age</label>
+                  <input id="age" name="age" type="number" inputmode="numeric" min="0" max="120" placeholder="e.g., 21" />
+                  <div class="help">You can provide either birthday or age.</div>
+                </div>
+
+                <div class="field">
+                  <label for="status">Status *</label>
+                  <select id="status" name="status" required>
+                    <option value="">Select…</option>
+                    <option value="single">Single</option>
+                    <option value="married">Married</option>
+                    <option value="solo_parent">Solo Parent</option>
+                    <option value="widow">Widow</option>
+                    <option value="widower">Widower</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="ministry">Lifestage Ministry *</label>
+                  <select id="ministry" name="ministry" required>
+                    <option value="">Select…</option>
+                    <option value="nxtgen">NxtGen</option>
+                    <option value="elevate">Elevate</option>
+                    <option value="b1g">B1G</option>
+                    <option value="wow">WOW</option>
+                    <option value="movement">Movement</option>
+                  </select>
+                  <div class="help">
+                    Depending on your selection, available schedules will appear below.
+                  </div>
+                </div>
+
+                <div id="nxtgenBox" class="notice" hidden>
+                  <strong>NxtGen Facebook Page</strong>
+                  <div class="muted" style="margin-top:6px;">
+                    Connect with NxtGen here:
+                    <a href="https://www.facebook.com/ccfnxtgen" target="_blank" rel="noreferrer">
+                      facebook.com/ccfnxtgen
+                    </a>
+                  </div>
+                </div>
+
+                <div id="scheduleWrap" class="field" hidden>
+                  <label for="scheduleId">Choose a DGroup Schedule *</label>
+                  <select id="scheduleId" name="scheduleId">
+                    <option value="">Select a schedule…</option>
+                  </select>
+                  <div id="scheduleHint" class="help"></div>
+                  <div id="followup" class="help"></div>
+                </div>
+
+                <div id="formError" class="error" role="alert"></div>
+                <div id="formSuccess" class="success" role="status"></div>
+
+                <button class="btn btn-primary" type="submit">Submit</button>
+              </form>
+            </div>
+
+            <div class="card">
+              <h2 style="margin:0 0 10px;">What happens next?</h2>
+              <p class="muted" style="margin:0 0 12px;">
+                After you submit, we’ll connect you with the DLeader listed for your chosen schedule.
+              </p>
+              <div class="grid" style="gap:10px;">
+                <div class="notice">
+                  <strong>1) We review your details</strong>
+                  <div class="muted" style="margin-top:6px;">Your response is saved locally into an Excel file.</div>
+                </div>
+                <div class="notice">
+                  <strong>2) We introduce you to a leader</strong>
+                  <div class="muted" style="margin-top:6px;">You’ll be contacted by the DLeader (dummy contact for now).</div>
+                </div>
+                <div class="notice">
+                  <strong>3) You begin discipleship</strong>
+                  <div class="muted" style="margin-top:6px;">Join a group where you can grow in God’s Word and community.</div>
+                </div>
+              </div>
+              <p class="help" style="margin-top:12px;">
+                Admin note: Schedules and DLeader names are in <code>data/schedules.json</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-include="/partials/footer.html"></div>
+    <script type="module" src="/assets/main.js"></script>
+    <script type="module" src="/assets/dgroup.js"></script>
+  </body>
+</html>
