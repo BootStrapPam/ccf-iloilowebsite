@@ -14,7 +14,50 @@
         <a href="/ministries.html">Lifestage Ministries</a>
         <a href="/dgroup.html">DGroup</a>
         <a href="/contact.html">Contact</a>
+        <button class="btn btn-primary btn-give" type="button" data-give-open>Give</button>
       </div>
     </nav>
   </div>
 </header>
+
+<div class="modal" data-give-modal hidden>
+  <div class="modal-backdrop" data-give-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="giveTitle">
+    <div class="modal-head">
+      <div>
+        <div class="pill">Give</div>
+        <h2 id="giveTitle" style="margin:8px 0 0;">Giving Details</h2>
+        <p class="muted" style="margin:6px 0 0;">Dummy accounts for now—replace with your real details.</p>
+      </div>
+      <button class="btn btn-ghost btn-close" type="button" aria-label="Close" data-give-close>Close</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="grid grid-2">
+        <div class="notice">
+          <strong>Bank Transfer</strong>
+          <div class="muted" style="margin-top:8px;">
+            Bank: Sample Bank<br />
+            Account Name: CCF Iloilo (Sample)<br />
+            Account No.: 1234-5678-9012
+          </div>
+        </div>
+        <div class="notice">
+          <strong>GCash</strong>
+          <div class="muted" style="margin-top:8px;">
+            Account Name: CCF Iloilo (Sample)<br />
+            Mobile No.: 09xx-xxx-xxxx
+          </div>
+        </div>
+      </div>
+
+      <div class="notice" style="margin-top:12px;">
+        <strong>Important Notes</strong>
+        <div class="muted" style="margin-top:8px; line-height:1.6;">
+          Please include your name + “Tithes/Offering” in the reference/notes. For questions, message our Facebook page
+          (dummy link).
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

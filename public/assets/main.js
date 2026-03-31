@@ -35,8 +35,37 @@ function setYear() {
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 }
 
+function wireGiveModal() {
+  const modal = document.querySelector("[data-give-modal]");
+  if (!modal) return;
+
+  const open = () => {
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    modal.querySelector(".btn-close")?.focus();
+  };
+
+  const close = () => {
+    modal.hidden = true;
+    document.body.style.overflow = "";
+    document.querySelector("[data-give-open]")?.focus();
+  };
+
+  document.addEventListener("click", (e) => {
+    const el = e.target?.closest?.("[data-give-open],[data-give-close]");
+    if (!el) return;
+    if (el.matches("[data-give-open]")) open();
+    if (el.matches("[data-give-close]")) close();
+  });
+
+  window.addEventListener("keydown", (e) => {
+    if (modal.hidden) return;
+    if (e.key === "Escape") close();
+  });
+}
+
 await includePartials();
 wireNavToggle();
 setActiveNav();
 setYear();
-
+wireGiveModal();
